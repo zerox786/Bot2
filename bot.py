@@ -1,7 +1,7 @@
 import asyncio, base64
 from pyrogram import Client, filters
 from pyrogram.errors import FloodWait
-from config settings import API_ID, API_HASH, BOT_TOKEN, DB_CHANNEL_ID, BOT_USERNAME
+from config import API_ID, API_HASH, BOT_TOKEN, DB_CHANNEL_ID, BOT_USERNAME
 
 app = Client("MyFileStoreBot", api_id=API_ID, api_hash=API_HASH, bot_token=BOT_TOKEN)
 
